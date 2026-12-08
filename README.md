@@ -4,6 +4,7 @@
 
 </div>
 ㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤ
 <div align="right">
 
 $\color{#2781CB}\huge\textsf{> i’ll alwayswait for you}$
@@ -19,6 +20,7 @@ $\color{#2781CB}\textsf{> hi}$
 $\color{#2781CB}\textsf{> le text}$
 
 </div>
+ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤ
 <div align="center">
 
