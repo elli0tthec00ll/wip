@@ -1,5 +1,6 @@
 <div align="center">
 <img width="2049" height="335" alt="top" src="https://github.com/user-attachments/assets/08476f5c-009b-42f7-a388-95a41dc8a7ec" />
+$\color{#2781CB}\huge\textsf{︶꒷꒦︶ ๋࣭ ⭑}$
 </div>
 ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤ
