@@ -4,12 +4,14 @@
 ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤ
 <div align="right">
+  
 $\color{#2781CB}\huge\textsf{> i’ll alwayswait for you}$
 
 $\color{#2781CB}\huge\textsf{> cuz you’remy friend}$
 </div>
 ㅤㅤㅤㅤㅤ
 <div align="left">
+  
 $\color{#2781CB}\textsf{> hi}$
 
 $\color{#2781CB}\textsf{> le text}$
