@@ -6,6 +6,7 @@
 <div align="right">
 
 $\color{#2781CB}\huge\textsf{︶꒷꒦︶ ๋࣭ ⭑}$
+$\color{#2781CB}\small\textsf{ik this looks badd ok shut up im trying}$
   
 $\color{#2781CB}\huge\textsf{> i’ll alwayswait for you}$
 
