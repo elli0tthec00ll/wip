@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="400" height="66" alt="top" src="https://github.com/user-attachments/assets/cb10e82f-c912-4086-b97c-a5e5b9f5e0af" />
+<img width="2049" height="335" alt="top" src="https://github.com/user-attachments/assets/0b1a3126-b07e-4303-9faa-a7b364cffee6" />
 
 </div>
 
@@ -15,6 +15,6 @@ $\color{#2781CB}\textsf{> cuz you’remy friend }$
 
 <div align="center">
 
-<img width="400" height="63" alt="bottom" src="https://github.com/user-attachments/assets/2b0c6dc7-e2ce-49a9-9c94-ddf2061a5478" />
+<img width="2049" height="335" alt="bottom" src="https://github.com/user-attachments/assets/b7b36d1f-0245-4e5a-82a9-688dea5e8f04" />
 
 </div>
