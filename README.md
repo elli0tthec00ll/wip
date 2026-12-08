@@ -6,8 +6,6 @@
 <div align="right">
 
 $\color{#2781CB}\huge\textsf{︶꒷꒦︶ ๋࣭ ⭑}$
-
-$\color{#2781CB}\small\textsf{ik this looks badd ok shut up im trying}$
   
 $\color{#2781CB}\huge\textsf{> i’ll alwayswait for you}$
 
@@ -24,4 +22,6 @@ $\color{#2781CB}\textsf{> le text}$
 ㅤㅤㅤㅤㅤ
 <div align="center">
 <img width="2049" height="278" alt="bottom" src="https://github.com/user-attachments/assets/3c534053-12ce-4132-b253-c8b97faeb958" />
+  
+$\color{#2781CB}\small\textsf{ik this looks badd ok shut up im trying}$
 </div>
